@@ -56,11 +56,12 @@ Project/
 
 ---
 
-##  Output (Optional)
-You can add screenshots of the Streamlit app UI here.
+##  Output
+<img width="1645" height="823" alt="Screenshot 2025-09-02 114042" src="https://github.com/user-attachments/assets/7794250e-20cd-4af6-91e7-b307c1c21c03" />
+<img width="1600" height="708" alt="Screenshot 2025-09-02 114117" src="https://github.com/user-attachments/assets/7a1a901c-217f-4e10-9af0-3ede2439a184" />
 
 ---
 
 ##  Acknowledgements
-- Dataset: Kaggle Loan Prediction dataset  
+- Dataset: https://www.kaggle.com/datasets/ninzaami/loan-predication 
 - Tools: Python, Scikit-learn, Streamlit, Pandas, Numpy  
